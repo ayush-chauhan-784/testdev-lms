@@ -1,0 +1,396 @@
+[
+  {
+    "name": "Aarav Sharma",
+    "mobile": "9000001001",
+    "course": "Web Development",
+    "source": "website",
+    "status": "new",
+    "daysAgo": 0,
+    "remarks": "Asked for course details."
+  },
+  {
+    "name": "Priya Verma",
+    "mobile": "9000001002",
+    "course": "UI/UX Design",
+    "source": "referral",
+    "status": "interested",
+    "daysAgo": 0,
+    "remarks": "Interested in weekend classes.",
+    "contact": {
+      "method": "call",
+      "note": "Discussed timings and duration."
+    },
+    "followUps": [
+      {
+        "daysFromNow": 1,
+        "note": "Share weekend batch schedule",
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "name": "Rohan Mehta",
+    "mobile": "9000001003",
+    "course": "Digital Marketing",
+    "source": "social media",
+    "status": "contacted",
+    "daysAgo": 0,
+    "remarks": "Requested the fee structure.",
+    "contact": {
+      "method": "whatsapp",
+      "note": "Shared an overview of the course."
+    },
+    "followUps": [
+      {
+        "daysFromNow": 2,
+        "note": "Send fee details",
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "name": "Sneha Kapoor",
+    "mobile": "9000001004",
+    "course": "Data Analytics",
+    "source": "website",
+    "status": "converted",
+    "daysAgo": 0,
+    "remarks": "Enrolled in the weekday batch.",
+    "contact": {
+      "method": "call",
+      "note": "Confirmed enrollment and payment."
+    }
+  },
+  {
+    "name": "Kabir Singh",
+    "mobile": "9000001005",
+    "course": "SEO Services",
+    "source": "phone",
+    "status": "follow-up",
+    "daysAgo": 1,
+    "remarks": "Waiting for approval on the service plan.",
+    "contact": {
+      "method": "call",
+      "note": "Reviewed monthly SEO packages."
+    },
+    "followUps": [
+      {
+        "daysFromNow": 3,
+        "note": "Confirm preferred service plan",
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "name": "Ananya Gupta",
+    "mobile": "9000001006",
+    "course": "Graphic Design",
+    "source": "walk-in",
+    "status": "interested",
+    "daysAgo": 1,
+    "remarks": "Wants a portfolio-building course.",
+    "contact": {
+      "method": "meeting",
+      "note": "Explained course projects and portfolio work."
+    },
+    "followUps": [
+      {
+        "daysFromNow": 2,
+        "note": "Send sample project list",
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "name": "Vivek Malhotra",
+    "mobile": "9000001007",
+    "course": "Full Stack Development",
+    "source": "website",
+    "status": "new",
+    "daysAgo": 2,
+    "remarks": "Requested a callback."
+  },
+  {
+    "name": "Isha Nair",
+    "mobile": "9000001008",
+    "course": "Digital Marketing",
+    "source": "social media",
+    "status": "lost",
+    "daysAgo": 2,
+    "remarks": "Budget does not match current pricing.",
+    "contact": {
+      "method": "call",
+      "note": "Discussed pricing; prospect declined."
+    }
+  },
+  {
+    "name": "Aditya Jain",
+    "mobile": "9000001009",
+    "course": "SEO Services",
+    "source": "referral",
+    "status": "converted",
+    "daysAgo": 3,
+    "remarks": "Signed up for the starter plan.",
+    "contact": {
+      "method": "meeting",
+      "note": "Confirmed service scope and start date."
+    }
+  },
+  {
+    "name": "Meera Joshi",
+    "mobile": "9000001010",
+    "course": "UI/UX Design",
+    "source": "website",
+    "status": "contacted",
+    "daysAgo": 3,
+    "remarks": "Asked for a demo session.",
+    "contact": {
+      "method": "email",
+      "note": "Sent the course outline."
+    },
+    "followUps": [
+      {
+        "daysFromNow": 5,
+        "note": "Arrange demo session",
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "name": "Arjun Bansal",
+    "mobile": "9000001011",
+    "course": "Data Analytics",
+    "source": "phone",
+    "status": "follow-up",
+    "daysAgo": 4,
+    "remarks": "Needs a reminder about admission.",
+    "contact": {
+      "method": "call",
+      "note": "Requested more time to decide."
+    },
+    "followUps": [
+      {
+        "daysFromNow": -1,
+        "note": "Call regarding admission decision",
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "name": "Nisha Rao",
+    "mobile": "9000001012",
+    "course": "Web Development",
+    "source": "website",
+    "status": "interested",
+    "daysAgo": 4,
+    "remarks": "Comparing weekday and weekend options.",
+    "contact": {
+      "method": "whatsapp",
+      "note": "Sent available class options."
+    },
+    "followUps": [
+      {
+        "daysFromNow": 4,
+        "note": "Confirm batch preference",
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "name": "Dev Patel",
+    "mobile": "9000001013",
+    "course": "Graphic Design",
+    "source": "walk-in",
+    "status": "new",
+    "daysAgo": 5,
+    "remarks": "Visited to ask about a short course."
+  },
+  {
+    "name": "Simran Kaur",
+    "mobile": "9000001014",
+    "course": "Digital Marketing",
+    "source": "referral",
+    "status": "converted",
+    "daysAgo": 5,
+    "remarks": "Completed admission formalities.",
+    "contact": {
+      "method": "meeting",
+      "note": "Confirmed batch and enrollment."
+    }
+  },
+  {
+    "name": "Rahul Khanna",
+    "mobile": "9000001015",
+    "course": "SEO Services",
+    "source": "social media",
+    "status": "follow-up",
+    "daysAgo": 6,
+    "remarks": "Requested a second quotation.",
+    "contact": {
+      "method": "email",
+      "note": "Sent the updated proposal."
+    },
+    "followUps": [
+      {
+        "daysFromNow": -2,
+        "note": "Check proposal approval",
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "name": "Pooja Iyer",
+    "mobile": "9000001016",
+    "course": "Full Stack Development",
+    "source": "website",
+    "status": "interested",
+    "daysAgo": 7,
+    "remarks": "Interested in the next available batch.",
+    "contact": {
+      "method": "call",
+      "note": "Explained eligibility and class format."
+    },
+    "followUps": [
+      {
+        "daysFromNow": 6,
+        "note": "Share enrollment link",
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "name": "Karan Arora",
+    "mobile": "9000001017",
+    "course": "Data Analytics",
+    "source": "other",
+    "status": "contacted",
+    "daysAgo": 8,
+    "remarks": "Asked about prerequisites.",
+    "contact": {
+      "method": "email",
+      "note": "Shared course prerequisites and syllabus."
+    },
+    "followUps": [
+      {
+        "daysFromNow": 5,
+        "note": "Check whether prerequisites are clear",
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "name": "Riya Sethi",
+    "mobile": "9000001018",
+    "course": "UI/UX Design",
+    "source": "phone",
+    "status": "lost",
+    "daysAgo": 9,
+    "remarks": "Not available for the current schedule.",
+    "contact": {
+      "method": "call",
+      "note": "Prospect may revisit in a later batch."
+    }
+  },
+  {
+    "name": "Aman Yadav",
+    "mobile": "9000001019",
+    "course": "Web Development",
+    "source": "referral",
+    "status": "converted",
+    "daysAgo": 10,
+    "remarks": "Confirmed enrollment.",
+    "contact": {
+      "method": "whatsapp",
+      "note": "Shared joining instructions."
+    }
+  },
+  {
+    "name": "Tanya Bose",
+    "mobile": "9000001020",
+    "course": "Graphic Design",
+    "source": "website",
+    "status": "new",
+    "daysAgo": 13,
+    "remarks": "Requested brochure via website."
+  },
+  {
+    "name": "Neha Bhatia",
+    "mobile": "9000001021",
+    "course": "SEO Services",
+    "source": "website",
+    "status": "follow-up",
+    "daysAgo": 15,
+    "remarks": "Proposal review is in progress.",
+    "contact": {
+      "method": "meeting",
+      "note": "Discussed target keywords and scope."
+    },
+    "followUps": [
+      {
+        "daysFromNow": -5,
+        "note": "Review the initial proposal",
+        "status": "rescheduled"
+      },
+      {
+        "daysFromNow": 2,
+        "note": "Call about revised proposal",
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "name": "Sahil Oberoi",
+    "mobile": "9000001022",
+    "course": "Full Stack Development",
+    "source": "phone",
+    "status": "lost",
+    "daysAgo": 17,
+    "remarks": "Selected another course provider.",
+    "contact": {
+      "method": "call",
+      "note": "Confirmed that the lead is closed."
+    }
+  },
+  {
+    "name": "Kritika Shah",
+    "mobile": "9000001023",
+    "course": "Digital Marketing",
+    "source": "referral",
+    "status": "converted",
+    "daysAgo": 25,
+    "remarks": "Joined the online training program.",
+    "contact": {
+      "method": "whatsapp",
+      "note": "Confirmed payment and onboarding."
+    }
+  },
+  {
+    "name": "Varun Desai",
+    "mobile": "9000001024",
+    "course": "Web Development",
+    "source": "walk-in",
+    "status": "contacted",
+    "daysAgo": 34,
+    "remarks": "Wants advanced course information.",
+    "contact": {
+      "method": "meeting",
+      "note": "Explained the advanced modules."
+    },
+    "followUps": [
+      {
+        "daysFromNow": -4,
+        "note": "Send advanced course brochure",
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "name": "Aditi Sinha",
+    "mobile": "9000001025",
+    "course": "Data Analytics",
+    "source": "website",
+    "status": "new",
+    "daysAgo": 45,
+    "remarks": "Asked to receive the next course brochure."
+  }
+]
